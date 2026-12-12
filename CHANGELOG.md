@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.19.7](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.6...v1.19.7) (2026-12-12)
+
+
+### Documentation
+
+* add Japanese and Korean implementation guide ([#115](https://github.com/arlequins/template-knowledge-agent/issues/115)) ([e0ca3ba](https://github.com/arlequins/template-knowledge-agent/commit/e0ca3ba7e53958fcc24cbae1d0a11df878bfa20d))
+
 ## [1.19.6](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.5...v1.19.6) (2026-12-12)
 
 
