@@ -16,6 +16,14 @@ embeddings. Real documents, source snapshots, database exports, evaluation
 questions, and API keys belong in ignored local paths and are never part of the
 public template.
 
+### 文書検索を使った回答を、同じ質問で検証する
+
+チャット、埋め込みウィジェット、MCPサーバーで知識を共有するためのテンプレートです。検索やモデルの設定を変えたときに回答を比較できるよう、評価用の質問と判定処理を分けています。
+
+**한국어** · 문서 기반 답변을 웹 채팅, 위젯, MCP 서버에 연결하는 템플릿입니다. 아래 평가 코드에서 질문별로 답변을 검증하는 방식을 확인할 수 있습니다.
+
+[モデル評価の手順](docs/model-evaluation.ja.md) · [回答評価の実装](apps/indexer/src/evaluate-pilot-answers.ts) · [日本語の開発実績](https://arlequins.github.io/beat/ja/) · [한국어 포트폴리오](https://arlequins.github.io/beat/ko/)
+
 ## Design priorities
 
 - Start with TypeScript, T3, and Fumadocs; add Java, Ruby, and C# through stable
