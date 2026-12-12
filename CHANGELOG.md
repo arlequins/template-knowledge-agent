@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.19.6](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.5...v1.19.6) (2026-12-12)
+
+
+### Bug Fixes
+
+* bump next from 16.4.1 to 16.4.5 in /examples/pilot/repository ([#111](https://github.com/arlequins/template-knowledge-agent/issues/111)) ([b051a4c](https://github.com/arlequins/template-knowledge-agent/commit/b051a4cceebc000cda039daaecf5c8fb5ae59329))
+* **deps:** patch web and transitive dependencies ([#114](https://github.com/arlequins/template-knowledge-agent/issues/114)) ([35d2a44](https://github.com/arlequins/template-knowledge-agent/commit/35d2a441d0bd10c32fecb6d3b190a6ebd8dfd274))
+
 ## [1.19.5](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.4...v1.19.5) (2026-11-09)
 
 
