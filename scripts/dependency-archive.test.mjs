@@ -47,6 +47,7 @@ test("container archives preserve glob selection and file contents", {
         "**/*.{txt,json}",
         "!ignored/**",
       ])
+      .map((name) => name.replaceAll("\\", "/"))
       .sort(),
     Object.keys(expected).sort(),
   );
