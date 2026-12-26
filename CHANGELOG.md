@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.19.7](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.6...v1.19.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#120](https://github.com/arlequins/template-knowledge-agent/issues/120)) ([87ab6ce](https://github.com/arlequins/template-knowledge-agent/commit/87ab6cef52e2aae95670b1c84809e6077504167f))
+* **deps:** secure remaining dependencies ([#121](https://github.com/arlequins/template-knowledge-agent/issues/121)) ([8f27afd](https://github.com/arlequins/template-knowledge-agent/commit/8f27afd97b04e7964d5b838923810a547208cbfd))
+
+
+### Documentation
+
+* add Japanese and Korean implementation guide ([#115](https://github.com/arlequins/template-knowledge-agent/issues/115)) ([e0ca3ba](https://github.com/arlequins/template-knowledge-agent/commit/e0ca3ba7e53958fcc24cbae1d0a11df878bfa20d))
+
 ## [1.19.6](https://github.com/arlequins/template-knowledge-agent/compare/v1.19.5...v1.19.6) (2026-12-12)
 
 
