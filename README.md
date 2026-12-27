@@ -1,8 +1,28 @@
 # template-knowledge-agent
 
-An AWS-ready, provider-neutral template for evidence-grounded chat over
-Fumadocs documentation, T3 monorepos, approved live application data, and
-eventually legacy codebases.
+Choose this template when an answer needs traceable evidence from approved
+documents or application data. It includes a PostgreSQL indexer and answer
+evaluation. For a local conversation loop without a database, start with
+[the Ollama and MinIO template](https://github.com/arlequins/template-agent).
+
+## Choose a first run
+
+| Goal | Path | External requirements |
+| --- | --- | --- |
+| Validate a clean checkout | Run the checks below | Node.js and pnpm from [package.json](package.json) |
+| Build a document assistant | Follow the [local pilot](#local-pilot) | Docker and an OpenAI API key. Model and embedding calls can cost money. |
+| Reuse the starter | [Create a separate repository](docs/create-derived-repository.md) | A separate output directory and a Git checkout |
+
+```sh
+pnpm install --frozen-lockfile
+pnpm test:template-init
+pnpm architecture:check
+```
+
+Keep the pilot corpus synthetic until you have reviewed the data sent to the
+chosen provider. The [evaluation rules](apps/indexer/src/evaluate-pilot-answers.ts)
+check observable features such as citation presence and filenames. Review
+whether a cited excerpt actually supports each claim separately.
 
 The same conversation and knowledge core serves three delivery surfaces:
 
